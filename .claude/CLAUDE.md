@@ -66,6 +66,9 @@ dorées et boutons dorés. Tout est dans `style.css` (variables `--nuit`, `--or`
 en fin de fichier), sans changement du HTML. Le dossier `brouillons/` (propositions d'accueil) n'est jamais enregistré
 sur GitHub (exclu dans `.git/info/exclude`).
 
+**Nom affiché (2 déc. 2026)** : « Éditions du Guetteur », sans « Les », partout sur le site (logo, menu, titres,
+pied de page, adresse).
+
 Les commentaires HTML `À FOURNIR`, `À COMPLÉTER` et `STRIPE` repèrent ce qui reste à remplir.
 
 ## Hébergement OVH et mise en ligne
